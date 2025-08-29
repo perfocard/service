@@ -1,0 +1,31 @@
+{
+    "name": "perfocard/service",
+    "description": "",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jarosław",
+            "email": "goszowski@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "perfocard/flow": "^1.0.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Perfocard\\Service\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Perfocard\\Service\\ServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
